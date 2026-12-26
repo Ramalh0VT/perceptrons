@@ -1,6 +1,6 @@
 import random
 
-def randomize_values_for_attributes_that_need_them():
+def set_array_with_two_randomized_values():
     array = []
 
     for _ in range(2):
@@ -10,7 +10,7 @@ def randomize_values_for_attributes_that_need_them():
 
 def set_inputs():
 
-    inputs = randomize_values_for_attributes_that_need_them()  
+    inputs = set_array_with_two_randomized_values() 
     
     return inputs
 
