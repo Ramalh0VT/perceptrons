@@ -19,11 +19,11 @@ inputs = set_inputs()
 class ai():
 
     def __init__():
-        self.weights = randomize_values_for_attributes_that_need_them()
-        self.bias = random.randin(-10, 10)
+        self.weights = set_array_with_two_randomized_values()
+        self.bias = random.randint(-10, 10)
     
-    def get_sum(inputs):
-        sum = return_sum(inputs)
+    def s(inputs):
+        sum = weight_sum(inputs)
 
         if sum >= 1:
             return 1
@@ -31,7 +31,7 @@ class ai():
         else:
             return 0
 
-    def return_sum(inputs):
+    def weight_sum(inputs):
         return self.weights[1] * inputs[1] + self.weights[2] * inputs[2] + self.bias
 
     def activation_function():
