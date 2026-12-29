@@ -11,20 +11,17 @@ def set_array_with_two_randomized_values():
     return array
 
 class ai():
+    def __init__(self):
+        self.weights = set_array_with_two_randomized_values()
+        self.bias = random.randint(-10, 10)
+ 
+    def weighted_sum(self):
 
-    weights = set_array_with_two_randomized_values()
-    bias = random.randint(-10, 10)
-    
-    def step_function():
-        
-        if act_in_step_function():
-            return True
-        else:
-            return False
+        return self.weights[1] * inputs[1] + self.weights[2] * inputs[2] + self.bias
+  
+    def act_in_step_function(self):
 
-    def act_in_step_function():
-
-        sum = weighted_sum()
+        sum = self.weighted_sum()
 
         if sum >= 1:
             return 1
@@ -32,9 +29,12 @@ class ai():
         else:
             return 0
 
-    def weighted_sum(inputs):
-
-        return weights[1] * inputs[1] + weights[2] * inputs[2] + self.bias
+    def step_function(self):
+        
+        if self.act_in_step_function():
+            return True
+        else:
+            return False
 
 
 inputs = set_array_with_two_randomized_values()
