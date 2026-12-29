@@ -16,8 +16,7 @@ class ai():
         self.bias = random.randint(-10, 10)
  
     def weighted_sum(self):
-
-        return self.weights[1] * inputs[1] + self.weights[2] * inputs[2] + self.bias
+       return self.weights[0] * inputs[0] + self.weights[1] * inputs[1] + self.bias
   
     def act_in_step_function(self):
 
