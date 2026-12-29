@@ -1,4 +1,5 @@
 import random
+from time import sleep
 
 def set_array_with_two_randomized_values():
 
@@ -11,10 +12,8 @@ def set_array_with_two_randomized_values():
 
 class ai():
 
-    def __init__():
-
-        self.weights = set_array_with_two_randomized_values()
-        self.bias = random.randint(-10, 10)
+    weights = set_array_with_two_randomized_values()
+    bias = random.randint(-10, 10)
     
     def step_function():
         
@@ -35,9 +34,17 @@ class ai():
 
     def weighted_sum(inputs):
 
-        return self.weights[1] * inputs[1] + self.weights[2] * inputs[2] + self.bias
+        return weights[1] * inputs[1] + weights[2] * inputs[2] + self.bias
 
 
 inputs = set_array_with_two_randomized_values()
 
+
+while True:
+    current_ai = ai()
+
+    if current_ai.step_function():
+        print("It was true")
+
+    sleep(1)
     
