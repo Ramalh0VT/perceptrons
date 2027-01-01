@@ -41,7 +41,16 @@ class ai():
 
 inputs = set_array_with_two_randomized_values()
 
+def attempt_to_read_current_ai():
+    try:
+        with open()
+
+    catch:
+        pass
+
 while True:
+    
+    
     current_ai = ai()
     
     result = current_ai.step_function()
