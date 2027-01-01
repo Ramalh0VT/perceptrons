@@ -45,7 +45,7 @@ while True:
     result = current_ai.step_function()
 
     if result == True:
-
-
+        with open("current_best_ai.txt", "w") as f:
+            f.write()
     sleep(1)
     
