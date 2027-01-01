@@ -34,12 +34,12 @@ class ai():
             return True
         else:
             return False
+
     def get_weights(self):
         return self.weights
 
 
 inputs = set_array_with_two_randomized_values()
-
 
 while True:
     current_ai = ai()
@@ -47,7 +47,11 @@ while True:
     result = current_ai.step_function()
 
     if result == True:
+
         with open("current_best_ai.txt", "w") as f:
             f.write(current_ai.get_weights())
+        
+        inputs = set_array_with_two_randomized_values()
+
     sleep(1)
     
