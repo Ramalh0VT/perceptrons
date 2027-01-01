@@ -41,9 +41,11 @@ inputs = set_array_with_two_randomized_values()
 
 while True:
     current_ai = ai()
+    
+    result = current_ai.step_function()
 
-    if current_ai.step_function():
-        print("It was true")
+    if result == True:
+
 
     sleep(1)
     
