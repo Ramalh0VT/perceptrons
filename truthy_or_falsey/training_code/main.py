@@ -14,7 +14,7 @@ class ai():
     def __init__(self):
         self.weights = set_array_with_two_randomized_values()
         self.bias = random.randint(-10, 10)
- 
+     
     def weighted_sum(self):
        return self.weights[0] * inputs[0] + self.weights[1] * inputs[1] + self.bias
   
@@ -34,6 +34,8 @@ class ai():
             return True
         else:
             return False
+    def get_weights(self):
+        return self.weights
 
 
 inputs = set_array_with_two_randomized_values()
@@ -46,6 +48,6 @@ while True:
 
     if result == True:
         with open("current_best_ai.txt", "w") as f:
-            f.write()
+            f.write(current_ai.get_weights())
     sleep(1)
     
